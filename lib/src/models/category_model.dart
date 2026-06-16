@@ -1,7 +1,8 @@
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+import 'package:flutter/material.dart';
+
 
 class Category {
-  final FaIconData icon;
+  final IconData icon;
   final String name;
 
   Category(this.icon, this.name);
